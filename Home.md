@@ -68,4 +68,6 @@ Pruebas de Robustez:
 
 Ejemplo: Eliminar un maratón y verificar que no se puede recuperar (status 500).
 
+# Suposiciones
 
+Basandonos en la naturaleza sencilla de la entrega, decidimos no hacer suposiciones. Esta decisión nos llevó a realizar una simplificación del análisis, cumpliendo estrictamente al contexto proporcionado y conocido. En coherencia con este planteamiento, adoptamos la postura  de abstenernos de formular o incorporar supuestos adicionales, priorizando así el trabajo con los elementos disponibles y evitando especulaciones que pudieran introducir complejidades.

@@ -24,7 +24,7 @@ Playwright simula acciones de usuario (click(), fill(), navigate()).
 
 
 ## API Testing
-Ek objtivoe es verificar el comportamiento del backend (REST API).
+El objetivo es verificar el comportamiento del backend (REST API).
 
 En api.spec.ts:
 

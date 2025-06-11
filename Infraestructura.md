@@ -127,6 +127,6 @@ pm2 save</code></pre>
     <pre><code>cat /home/azureuser/.pm2/logs/frontend-error.log</code></pre>
   </li>
 </ul>
-
+[Video informativo cambios e implementaciones](https://youtu.be/X-h3oqw0Wqs)
 </div>
 
